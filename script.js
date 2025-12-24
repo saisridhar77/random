@@ -16,11 +16,10 @@ const sorryTexts = [
   "i know forgiveness takes time, and i’ll wait if i have to",
   "you’re too important to me to give up like this",
   "i’m genuinely sorry, more than i know how to explain 🥹",
-  "please don’t let one mistake erase everything we are 💔",
+  "please don’t let my mistakes erase everything we are 💔",
   "i promise i’ll learn, grow, and do better from here",
   "if i could prove this with actions instead of words, i would",
   "i value you, your feelings, truly 💙",
-  "losing you would hurt more than admitting i was wrong",
   "i’m here, still choosing you, still apologizing, still hoping"
 ];
 
@@ -84,3 +83,4 @@ yesBtn.addEventListener("click", () => {
   msg.textContent =
     "yayyy 🥹💙 thank you for being you. i promise i’ll do better.";
 });
+
