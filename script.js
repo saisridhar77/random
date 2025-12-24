@@ -81,6 +81,7 @@ noBtn.addEventListener("mouseenter", () => {
 yesBtn.addEventListener("click", () => {
   msg.classList.remove("hidden");
   msg.textContent =
-    "yayyy 🥹💙 thank you for being you. i promise i’ll do better.";
+    "yayyy 🥹💙 thank youuuu 🫂🫂🫂🫂🫂. i promise i’ll do better.";
 });
+
 
